@@ -54,7 +54,7 @@ Mar 04 09:00:05 pranav systemd[1]: Status: open to new DevOps / Cloud / ML-Infra
 ### 🖧 The Fleet
 
 <div align="center">
-<img src="./fleet-diagram-dashboard.gif" alt="Animated infrastructure fleet dashboard: monitoring core with status cards for on-prem, Jenkins, AWS, Azure GPU, and GCP" width="700"/>
+<img src="./fleet-diagram-modern.png" alt="Infrastructure at a glance: on-prem, Jenkins, AWS, Azure GPU, and GCP status cards" width="700"/>
 </div>
 
 17–18 servers spanning on-prem, AWS, Azure, and GCP — application, monitoring, GPU/AI, and media (TURN) infrastructure, keeping a production digital-human platform online.
