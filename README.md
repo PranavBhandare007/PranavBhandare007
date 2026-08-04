@@ -53,18 +53,9 @@ Mar 04 09:00:05 pranav systemd[1]: Status: open to new DevOps / Cloud / ML-Infra
 
 ### 🖧 The Fleet
 
-```
-                                   ┌─────────────────────────┐
-                                   │       MONITORING        │
-                                   │  Prometheus / Grafana   │
-                                   └────────────┬────────────┘
-     ┌──────────────┬──────────────┬────────────┴───────────┬──────────────┬───────────────┐
-     │              │              │                        │              │               │
-┌────┴────┐   ┌─────┴─────┐   ┌────┴────┐             ┌─────┴─────┐  ┌─────┴─────┐  ┌──────┴──────┐
-│ ON-PREM │   │  ON-PREM  │   │ JENKINS │             │    AWS    │  │ AZURE GPU │  │     GCP     │
-│app srvrs│   │media/TURN │   │  CI/CD  │             │EKS·EC2·VPC│  │ A100/NC24 │  │ GCE·VPC·IAM │
-└─────────┘   └───────────┘   └─────────┘             └───────────┘  └───────────┘  └─────────────┘
-```
+<div align="center">
+<img src="./fleet-diagram-dashboard.gif" alt="Animated infrastructure fleet dashboard: monitoring core with status cards for on-prem, Jenkins, AWS, Azure GPU, and GCP" width="700"/>
+</div>
 
 17–18 servers spanning on-prem, AWS, Azure, and GCP — application, monitoring, GPU/AI, and media (TURN) infrastructure, keeping a production digital-human platform online.
 
