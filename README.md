@@ -54,12 +54,12 @@ Mar 04 09:00:05 pranav systemd[1]: Status: open to new DevOps / Cloud / ML-Infra
 ### 🖧 The Fleet
 
 ```
-                                   ┌─────────────────────────┐
+                                   ┌───────────────────────┐
                                    │       MONITORING        │
                                    │  Prometheus / Grafana   │
-                                   └────────────┬────────────┘
-     ┌──────────────┬──────────────┬────────────┴───────────┬──────────────┬───────────────┐
-     │              │              │                        │              │               │
+                                   └────────────┬─────────────┘
+     ┌──────────────┬──────────────┬────────────┴───────────┬──────────────┬──────────────┐
+     │              │              │                        │              │              │
 ┌────┴────┐   ┌─────┴─────┐   ┌────┴────┐             ┌─────┴─────┐  ┌─────┴─────┐  ┌──────┴──────┐
 │ ON-PREM │   │  ON-PREM  │   │ JENKINS │             │    AWS    │  │ AZURE GPU │  │     GCP     │
 │app srvrs│   │media/TURN │   │  CI/CD  │             │EKS·EC2·VPC│  │ A100/NC24 │  │ GCE·VPC·IAM │
@@ -106,10 +106,9 @@ A full pipeline from Terraform-provisioned AWS infrastructure to a live, monitor
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Streak
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=PranavBhandare007&show_icons=true&theme=tokyonight&hide_border=true&title_color=F2A93B&icon_color=4FD1E0&text_color=93A5B5&bg_color=0A0E13" alt="Pranav's GitHub Stats" height="165"/>
 <img src="https://streak-stats.demolab.com/?user=PranavBhandare007&theme=tokyonight&hide_border=true&ring=F2A93B&fire=F2A93B&currStreakLabel=4FD1E0&background=0A0E13" alt="GitHub Streak" height="165"/>
 </div>
 
