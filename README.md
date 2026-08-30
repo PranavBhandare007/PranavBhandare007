@@ -71,11 +71,23 @@ Mar 04 09:00:05 pranav systemd[1]: Status: open to new DevOps / Cloud / ML-Infra
 | **L1 · Systems & Languages** | Linux (Ubuntu) · Bash · Python · MySQL |
 | **Cloud & IaC** | AWS (EC2, VPC, S3, EKS, IAM, ECR) · Azure (VMs, GPU-tier) · GCP (Compute Engine, VPC, IAM) · Terraform |
 | **Containers & Orchestration** | Docker (multi-stage builds) · Kubernetes (Deployments, Services, StatefulSets, PV/PVC, RBAC) |
+| Agentic AI / LLM 🩺 | LLM API integration (OpenRouter) · Python agent design · pandas/NumPy telemetry analysis · FastAPI webhook services |
 
 ---
 
 ### 🚀 Featured Build
+## Agentic AI
+**[🩺 Infra ER — Agentic AI Incident-Triage Platform](https://github.com/PranavBhandare007/Incident-Triage-Agent)**
+An agentic AI system that watches infrastructure alerts fire, pulls live evidence from Prometheus, and reasons over it with an LLM to produce a root-cause hypothesis — instead of trusting the alert label at face value. In testing, it correctly flagged a case where a fired alert disagreed with the actual live metrics.
 
+- Built a FastAPI webhook that cross-validates fired alerts against real Prometheus evidence (baseline, peak, trend) before triage — not just alert metadata
+- Integrated an LLM (via OpenRouter) for automated root-cause analysis, confidence scoring, and remediation steps
+- Containerized the full observability stack (Prometheus, Alertmanager, Grafana, node_exporter, NVIDIA DCGM) via Docker Compose on a GPU-enabled Linux host
+- Built a real-time dashboard visualizing live system vitals and AI-generated triage results
+
+`Python` `FastAPI` `Prometheus` `Alertmanager` `Docker` `LLM/OpenRouter` `pandas/NumPy`
+
+## End-to-End Devops 
 **[End-to-End DevOps Project](https://github.com/PranavBhandare007/End-to-end-Devops-Project)**
 A full pipeline from Terraform-provisioned AWS infrastructure to a live, monitored microservices stack on Kubernetes.
 - Provisioned VPCs, compute, storage, and networking on AWS with Terraform
